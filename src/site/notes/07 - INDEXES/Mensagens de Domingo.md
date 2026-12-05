@@ -1,5 +1,5 @@
 ---
-{"tags":["pregacao"],"dg-publish":true,"dg-note-icon":"signpost","noteIcon":"signpost","kanban-plugin":"board","permalink":"/07-indexes/mensagens-de-domingo/","dgPassFrontmatter":true,"created":"2026-07-11T13:25:15.386+01:00","updated":"2026-11-11T11:13:29.847+00:00","dg-note-properties":{"tags":["pregacao"],"noteIcon":"signpost","kanban-plugin":"board"}}
+{"tags":["pregacao"],"dg-publish":true,"dg-note-icon":"signpost","noteIcon":"signpost","kanban-plugin":"board","permalink":"/07-indexes/mensagens-de-domingo/","dgPassFrontmatter":true,"created":"2026-07-11T13:25:15.386+01:00","updated":"2026-11-28T16:28:02.885+00:00","dg-note-properties":{"tags":["pregacao"],"noteIcon":"signpost","kanban-plugin":"board"}}
 ---
 
 
@@ -21,6 +21,7 @@
 - [ ] [[05 - MAIN NOTES (PERMANENT ZETTEL)/Por que não sou ateu\|Por que não sou ateu]]
 - [ ] [[05 - MAIN NOTES (PERMANENT ZETTEL)/Estímulos\|Estímulos]]
 - [ ] [[05 - MAIN NOTES (PERMANENT ZETTEL)/O que te acontece quando morreres\|O que te acontece quando morreres]]
+- [ ] [[05 - MAIN NOTES (PERMANENT ZETTEL)/José e o Egito\|José e o Egito]]
 
 
 ## A falar

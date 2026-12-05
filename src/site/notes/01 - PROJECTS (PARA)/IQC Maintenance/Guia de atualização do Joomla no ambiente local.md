@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"tags":["Canon","Joomla"],"mature-status":"canon","created":"2026-07-11T13:25:13.885+01:00","dg-note-icon":"canon","noteIcon":"canon","updated":"2026-07-21T17:23:27.863+01:00","dgPassFrontmatter":true,"permalink":"/01-projects-para/iqc-maintenance/guia-de-atualizacao-do-joomla-no-ambiente-local/","dg-note-properties":{"tags":["Canon","Joomla"],"mature-status":"canon","created":"2026-03-04 11:58","noteIcon":"canon","updated":"2026-03-04 11:58","dgPassFrontmatter":"true"}}
+{"dg-publish":true,"tags":["Canon","Joomla"],"mature-status":"canon","created":"2026-07-11T13:25:13.885+01:00","dg-note-icon":"canon","noteIcon":"canon","updated":"2026-12-05T20:48:53.782+00:00","dgPassFrontmatter":true,"permalink":"/01-projects-para/iqc-maintenance/guia-de-atualizacao-do-joomla-no-ambiente-local/","dg-note-properties":{"tags":["Canon","Joomla"],"mature-status":"canon","created":"2026-03-04 11:58","noteIcon":"canon","updated":"2026-03-04 11:58","dgPassFrontmatter":"true"}}
 ---
 
 [[Home\|Back home]]
@@ -44,16 +44,25 @@ wget https://sourceforge.net/projects/xampp/files/XAMPP%20Linux/8.0.30/xampp-lin
 ```
    - Siga os passos no ecrã para completar a instalação em `/opt/lampp`.  
   
-2. **Download do Site (via lftp):**  
-   - Para descarregar o `public_html`:  
+2. **Download do Site e Base de Dados:**  
+   - Para descarregar o `public_html` (via `lftp`):  
 ```bash  
      lftp -u 'dapb@iqc.pt' -e "set ssl:verify-certificate no; mirror --verbose /public_html /home/dariobotas/iqc/public_html_local; quit" ftp.iqc.pt
 ```   
- Irá pedir a senha de ftp e depois irá descarregar os ficheiros para a pasta indicada no /home/dariobotas …
- - Para descarregar a Base de Dados (Dump SQL):  
-```bash  
-     lftp -u 'utilizador','password' -e "get iqc_antes_update.sql; quit" ftp.iqc.pt  
-```
+     Irá pedir a senha de ftp e depois irá descarregar os ficheiros para a pasta indicada no /home/dariobotas …
+   - Para descarregar a Base de Dados (Dump SQL via `mysqldump`):  
+     Com os dados do `configuration.php`, o comando fica:
+
+     ```bash
+     mysqldump -h iqc.pt -u iqcpt_2017 -p iqcpt_2017 > backup.sql
+     ```
+
+     Quando o terminal pedir `Enter password:`, introduz `#marinha2017` (a senha não aparece no ecrã enquanto escreves).
+
+     **Pontos de atenção:**
+     - **Caracteres especiais (`#`) na senha:** Evita passar `#marinha2017` diretamente na linha de comandos sem aspas (se alguma vez o usares num comando), porque `#` inicia um comentário na shell. Usar `-p` e escrever a senha no prompt interativo evita esse problema.
+     - **Host remoto vs. `localhost`:** No ficheiro vem `localhost` porque o Joomla corre no próprio servidor. Para ligar a partir do WSL, usas `iqc.pt` (ou o IP do servidor) e precisas de ter o teu IP público do WSL autorizado no *Remote MySQL®* do cPanel.
+     - **Versões de cliente MySQL/MariaDB recentes:** Se o `mysqldump` no WSL der aviso ou erro por incompatibilidade de autenticação ou SSL/TLS com o servidor remoto, podes acrescentar `--column-statistics=0` (se aplicável à versão) ou verificar a flag de TLS do teu cliente `mysqldump`.
 3. **Restauro do Site:**  
    - Colocar os ficheiros em `/opt/lampp/htdocs/`.  
    - Importar o `.sql` via phpMyAdmin ou CLI.  
