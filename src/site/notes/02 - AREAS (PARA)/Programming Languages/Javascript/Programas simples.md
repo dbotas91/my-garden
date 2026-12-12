@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/02-areas-para/programming-languages/javascript/programas-simples/","dgPassFrontmatter":true,"noteIcon":"child","created":"2026-07-11T13:25:14.908+01:00","updated":"2026-07-11T13:25:14.908+01:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/02-areas-para/programming-languages/javascript/programas-simples/","dgPassFrontmatter":true,"noteIcon":"child","created":"2026-11-28T04:40:45.273+00:00","updated":"2026-11-28T04:40:45.273+00:00","dg-note-properties":{}}
 ---
 
 

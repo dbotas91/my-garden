@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"tags":["Canon","Joomla"],"mature-status":"canon","created":"2026-07-11T13:25:13.885+01:00","dg-note-icon":"canon","noteIcon":"canon","updated":"2026-12-05T20:48:53.782+00:00","dgPassFrontmatter":true,"permalink":"/01-projects-para/iqc-maintenance/guia-de-atualizacao-do-joomla-no-ambiente-local/","dg-note-properties":{"tags":["Canon","Joomla"],"mature-status":"canon","created":"2026-03-04 11:58","noteIcon":"canon","updated":"2026-03-04 11:58","dgPassFrontmatter":"true"}}
+{"dg-publish":true,"tags":["Canon","Joomla"],"mature-status":"canon","created":"2026-11-28T04:40:44.249+00:00","dg-note-icon":"canon","noteIcon":"canon","updated":"2026-12-03T14:59:18.334+00:00","dgPassFrontmatter":true,"permalink":"/01-projects-para/iqc-maintenance/guia-de-atualizacao-do-joomla-no-ambiente-local/","dg-note-properties":{"tags":["Canon","Joomla"],"mature-status":"canon","created":"2026-03-04 11:58","noteIcon":"canon","updated":"2026-03-04 11:58","dgPassFrontmatter":"true"}}
 ---
 
 [[Home\|Back home]]

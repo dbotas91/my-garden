@@ -1,5 +1,5 @@
 ---
-{"tags":["articles"],"dg-publish":true,"dg-note-icon":"child","noteIcon":"child","permalink":"/03-rough-notes-fleeting-zettel/artigo-historico-sobre-bart-ehrman-para-a-iqc/","dgPassFrontmatter":true,"created":"2026-07-11T13:25:14.924+01:00","updated":"2026-07-11T13:25:14.924+01:00","dg-note-properties":{"tags":["articles"],"noteIcon":"child"}}
+{"tags":["articles"],"dg-publish":true,"dg-note-icon":"child","noteIcon":"child","permalink":"/03-rough-notes-fleeting-zettel/artigo-historico-sobre-bart-ehrman-para-a-iqc/","dgPassFrontmatter":true,"created":"2026-11-28T04:40:45.275+00:00","updated":"2026-11-28T04:40:45.277+00:00","dg-note-properties":{"tags":["articles"],"noteIcon":"child"}}
 ---
 
 # Artigo Histórico sobre Bart Ehrman para a IQC
