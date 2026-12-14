@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"created":"2026-07-11T13:25:15.304+01:00","tags":["dispensacional"],"message_category":"Doutrinal","dg-note-icon":"adult","noteIcon":"adult","permalink":"/05-main-notes-permanent-zettel/presentes-diferentes/","dgPassFrontmatter":true,"updated":"2026-07-11T13:25:15.304+01:00","dg-note-properties":{"created":null,"tags":["dispensacional"],"message_category":"Doutrinal","noteIcon":"adult"}}
+{"dg-publish":true,"created":"2026-11-28T04:40:45.986+00:00","tags":["dispensacional"],"message_category":"Doutrinal","dg-note-icon":"adult","noteIcon":"adult","permalink":"/05-main-notes-permanent-zettel/presentes-diferentes/","dgPassFrontmatter":true,"updated":"2026-11-28T04:40:45.988+00:00","dg-note-properties":{"created":null,"tags":["dispensacional"],"message_category":"Doutrinal","noteIcon":"adult"}}
 ---
 
 Status: [[09 - STATUS NOTES/Adult\|Adult]], [[09 - STATUS NOTES/Proferido\|Proferido]]

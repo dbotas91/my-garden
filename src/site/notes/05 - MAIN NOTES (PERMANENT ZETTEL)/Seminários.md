@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"tags":["seminário"],"mature-status":"Adult","message_category":"Devocional","created":"2026-07-11T13:25:15.320+01:00","speech-status":"Proferido","local":"iqc","dg-note-icon":"adult","noteIcon":"adult","updated":"2026-07-11T13:25:15.320+01:00","title":"Seminário","dgPassFrontmatter":true,"permalink":"/05-main-notes-permanent-zettel/seminarios/","dg-note-properties":{"tags":["seminário"],"mature-status":"Adult","message_category":"Devocional","created":"Semptember 28, 2019 13:41","speech-status":"Proferido","local":"iqc","noteIcon":"adult","updated":"<% tp.date.now(\"YYYY-MM-DD HH:mm\") %>","title":"Seminário","dgPassFrontmatter":"true"}}
+{"dg-publish":true,"tags":["seminário"],"mature-status":"Adult","message_category":"Devocional","created":"2026-11-28T04:40:46.028+00:00","speech-status":"Proferido","local":"iqc","dg-note-icon":"adult","noteIcon":"adult","updated":"2026-11-28T04:40:46.030+00:00","title":"Seminário","dgPassFrontmatter":true,"permalink":"/05-main-notes-permanent-zettel/seminarios/","dg-note-properties":{"tags":["seminário"],"mature-status":"Adult","message_category":"Devocional","created":"Semptember 28, 2019 13:41","speech-status":"Proferido","local":"iqc","noteIcon":"adult","updated":"<% tp.date.now(\"YYYY-MM-DD HH:mm\") %>","title":"Seminário","dgPassFrontmatter":"true"}}
 ---
 
 [[Home\|Back home]]
