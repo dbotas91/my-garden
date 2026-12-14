@@ -1,5 +1,5 @@
 ---
-{"tags":["bibleplan"],"dg-publish":true,"dg-note-icon":"signpost","noteIcon":"signpost","permalink":"/07-indexes/bible-reading-plan-nt/","dgPassFrontmatter":true,"created":"2026-07-11T13:25:15.368+01:00","updated":"2026-07-11T13:25:15.368+01:00","dg-note-properties":{"tags":["bibleplan"],"noteIcon":"signpost"}}
+{"tags":["bibleplan"],"dg-publish":true,"dg-note-icon":"signpost","noteIcon":"signpost","permalink":"/07-indexes/bible-reading-plan-nt/","dgPassFrontmatter":true,"created":"2026-11-28T04:40:46.183+00:00","updated":"2026-11-28T04:40:46.184+00:00","dg-note-properties":{"tags":["bibleplan"],"noteIcon":"signpost"}}
 ---
 
 

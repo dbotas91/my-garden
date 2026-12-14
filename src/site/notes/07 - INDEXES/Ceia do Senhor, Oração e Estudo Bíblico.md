@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"tags":null,"created":"2026-11-28T04:40:46.185+00:00","updated":"2026-12-12T23:01:57.386+00:00","dg-note-icon":"signpost","noteIcon":"signpost","dgPassFrontmatter":true,"permalink":"/07-indexes/ceia-do-senhor-oracao-e-estudo-biblico/","dg-note-properties":{"tags":null,"created":"<% tp.date.now(\"YYYY-MM-DD HH:mm\") %>","updated":"<% tp.date.now(\"YYYY-MM-DD HH:mm\") %>","noteIcon":"signpost","dgPassFrontmatter":"true"}}
+{"dg-publish":true,"tags":null,"created":"2026-11-28T04:40:46.185+00:00","updated":"2026-12-14T11:21:47.826+00:00","dg-note-icon":"signpost","noteIcon":"signpost","dgPassFrontmatter":true,"permalink":"/07-indexes/ceia-do-senhor-oracao-e-estudo-biblico/","dg-note-properties":{"tags":null,"created":"<% tp.date.now(\"YYYY-MM-DD HH:mm\") %>","updated":"<% tp.date.now(\"YYYY-MM-DD HH:mm\") %>","noteIcon":"signpost","dgPassFrontmatter":"true"}}
 ---
 
 [[Home\|Back home]]
@@ -52,6 +52,7 @@ Estão organizados por ano-mês com referências às Tags.
 - [[06 - DAILY-WEEKLY TASKS/Ceia e ED - 20-09-2026\|Ceia e ED - 20-09-2026]]
 - [[06 - DAILY-WEEKLY TASKS/Ceia e ED - 15-11-2026\|Ceia e ED - 15-11-2026]]
 - [[06 - DAILY-WEEKLY TASKS/Ceia e ED - 06-12-2026\|Ceia e ED - 06-12-2026]]
+- [[06 - DAILY-WEEKLY TASKS/Ceia e ED - 13-12-2026\|Ceia e ED - 13-12-2026]]
 
 ## 2025
 ### Tags (Por ano-mês)
