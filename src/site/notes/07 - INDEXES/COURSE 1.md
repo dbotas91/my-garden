@@ -1,5 +1,5 @@
 ---
-{"tags":[null],"dg-publish":true,"dg-note-icon":"signpost","noteIcon":"signpost","permalink":"/07-indexes/course-1/","dgPassFrontmatter":true,"created":"2026-07-11T13:25:15.384+01:00","updated":"2026-07-11T13:25:15.384+01:00","dg-note-properties":{"tags":[null],"noteIcon":"signpost"}}
+{"tags":[null],"dg-publish":true,"dg-note-icon":"signpost","noteIcon":"signpost","permalink":"/07-indexes/course-1/","dgPassFrontmatter":true,"created":"2026-11-28T04:40:46.184+00:00","updated":"2026-11-28T04:40:46.185+00:00","dg-note-properties":{"tags":[null],"noteIcon":"signpost"}}
 ---
 
 # 🌍 COURSE 1

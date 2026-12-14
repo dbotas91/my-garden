@@ -1,5 +1,5 @@
 ---
-{"tags":["siteiqc"],"dg-publish":true,"dg-note-icon":"signpost","noteIcon":"signpost","permalink":"/07-indexes/site-iqc/","dgPassFrontmatter":true,"created":"2026-07-11T13:25:15.386+01:00","updated":"2026-07-24T12:11:13.540+01:00","dg-note-properties":{"tags":["siteiqc"],"noteIcon":"signpost"}}
+{"tags":["siteiqc"],"dg-publish":true,"dg-note-icon":"signpost","noteIcon":"signpost","permalink":"/07-indexes/site-iqc/","dgPassFrontmatter":true,"created":"2026-11-28T04:40:46.210+00:00","updated":"2026-11-28T04:40:46.210+00:00","dg-note-properties":{"tags":["siteiqc"],"noteIcon":"signpost"}}
 ---
 
 # 💻 Site IQC

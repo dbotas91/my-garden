@@ -1,5 +1,5 @@
 ---
-{"tags":["2026-11"],"dg-publish":true,"dg-note-icon":"chest","noteIcon":"chest","permalink":"/06-daily-weekly-tasks/reuniao-zoom-iqc-22-11-2026/","dgPassFrontmatter":true,"created":"2026-11-28T16:28:02.885+00:00","updated":"2026-11-28T16:28:02.885+00:00","dg-note-properties":{"tags":["2026-11"],"noteIcon":"chest"}}
+{"tags":["2026-11"],"dg-publish":true,"dg-note-icon":"chest","noteIcon":"chest","permalink":"/06-daily-weekly-tasks/reuniao-zoom-iqc-22-11-2026/","dgPassFrontmatter":true,"created":"2026-11-28T04:40:46.169+00:00","updated":"2026-11-28T04:40:46.172+00:00","dg-note-properties":{"tags":["2026-11"],"noteIcon":"chest"}}
 ---
 
 Status: [[09 - STATUS NOTES/Concluído\|Concluído]]
