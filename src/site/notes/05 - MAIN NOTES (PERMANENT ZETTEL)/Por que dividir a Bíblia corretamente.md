@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"tags":["divisaodabiblia"],"mature-status":"Teen","message_category":"Doutrinal","created":"2026-11-28T04:40:45.953+00:00","speech-status":"Calado","local":"fontaínhas, iqc","dg-note-icon":"teen","noteIcon":"teen","updated":"2026-11-28T04:40:45.958+00:00","title":"Por que e porque dividir a Bíblia corretamente","dgPassFrontmatter":true,"permalink":"/05-main-notes-permanent-zettel/por-que-dividir-a-biblia-corretamente/","dg-note-properties":{"tags":["divisaodabiblia"],"mature-status":"Teen","message_category":"Doutrinal","created":"2026-06-29 18:16","speech-status":"Calado","local":"fontaínhas, iqc","noteIcon":"teen","updated":"2026-06-29 18:16","title":"Por que e porque dividir a Bíblia corretamente","dgPassFrontmatter":"true"}}
+{"dg-publish":true,"tags":["divisaodabiblia"],"mature-status":"Teen","message_category":"Doutrinal","created":"2026-11-21T15:03:43.550+00:00","speech-status":"Calado","local":"fontaínhas, iqc","dg-note-icon":"teen","noteIcon":"teen","updated":"2026-12-28T21:07:15.137+00:00","title":"Por que e porque dividir a Bíblia corretamente","dgPassFrontmatter":true,"permalink":"/05-main-notes-permanent-zettel/por-que-dividir-a-biblia-corretamente/","dg-note-properties":{"tags":["divisaodabiblia"],"mature-status":"Teen","message_category":"Doutrinal","created":"2026-06-29 18:16","speech-status":"Calado","local":"fontaínhas, iqc","noteIcon":"teen","updated":"2026-06-29 18:16","title":"Por que e porque dividir a Bíblia corretamente","dgPassFrontmatter":"true"}}
 ---
 
 [[Home\|Back home]]
@@ -201,16 +201,68 @@ Vejamos alguns pontos de contraste.
 - Praticar boas obras e repartir: 1 Timóteo 6:18 ("Que façam bem, que sejam ricos em boas obras, generosos, prontos a repartir").
 - Investir na mensagem cristã/futuro: 1 Timóteo 6:19 ("Assim ajuntem para si tesouro melhor para o futuro, para que se apressem a possuir a vida que é verdadeiramente vida").
 ---
-Até aqui nas Fontaínhas
+Até aqui nas Fontaínhas e IQC
 
 ---
 ## 6 Seu Casamento
 
-Entender a mudança dispensacional da lei para a graça mudará para sempre a maneira como você pensa sobre seu relacionamento com seu cônjuge e filhos. A face sem graça do legalismo muitas vezes habita em lares e casamentos cristãos. Quando o mistério de Cristo e da igreja é ensinado, o legalismo é despejado, e o amor pode crescer entre pessoas que de outra forma seriam incompatíveis.
+Entender a mudança dispensacional da lei para a graça mudará para sempre a maneira como você pensa sobre seu relacionamento com o seu cônjuge e filhos. 
+A face sem graça do legalismo muitas vezes habita em lares e casamentos cristãos. Quando o mistério de Cristo e da igreja é ensinado, o legalismo é despejado, e o amor pode crescer entre pessoas que de outra forma seriam incompatíveis.
+
+| Eixo                                 | Evangelhos (contexto da Lei / Reino a Israel)                                                  | Epístolas Paulinas (dispensação da graça / Corpo de Cristo)                                                                             | Implicação prática para o lar                                                                                                                                                                                                            |
+| ------------------------------------ | ---------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Base teológica                       | Criação e aliança mosaica (Mt 19:4-6; Mc 10:1-9).                                              | O mistério de Cristo e da Igreja (Ef 5:31-32).                                                                                          | Hoje o casamento deixa de ser só "cumprir um mandamento" e passa a retratar na prática a graça e entrega entre esposo e esposa tal como o mistério do relacionamento de Cristo e a Igreja.                                               |
+| Divórcio e recasamento               | Ênfase na proibição e na exceção ligada à porneia (Mt 5:32; Mt 19:9; Lc 16:18).                | Regra de não abandonar o cônjuge + cláusula paulina para cônjuge incrédulo que decide partir (1 Co 7:10-16).                            | Exige distinguir entre o padrão ideal de Deus e o tratamento pastoral de situações mistas/quebradas. Muitos usam os evangelhos para permitir o divórcio, ainda mais se for um crente com um descrente. Paulo coloca este tema às claras. |
+| Casamento misto (crente / descrente) | A separação aliança-Lei pesa contra a contaminação (cf. Esdras/Neemias no AT; foco em Israel). | O cônjuge incrédulo e os filhos são "santificados" na relação; o crente tem liberdade de permanecer em paz (1 Co 7:12-14).              | Reduz o medo legalista de "contaminar" a casa e substitui-o por testemunho de graça.                                                                                                                                                     |
+| Celibato e prioridade                | Elogio aos "eunucos por causa do reino dos céus" (Mt 19:12).                                   | Liberdade para o solteirismo por causa do serviço sem distrações, sem proibir o casamento (1 Co 7:1-9, 32-35).                          | Evita transformar o casamento num ídolo ou o celibato numa casta superior.                                                                                                                                                               |
+| Autoridade e entrega                 | Chamado à justiça que exceda a dos escribas e fariseus (Mt 5:20).                              | Cabeça como entrega sacrificial ("amou a igreja e se entregou por ela") e sujeição voluntária/mútua no Senhor (Ef 5:21-33; 1 Co 7:3-4). | Combate tanto o patriarcado duro/legalista como o egoísmo individualista.                                                                                                                                                                |
+| Filhos e disciplina                  | Bênção das crianças no Reino (Mc 10:13-16) e severidade da Lei contra a rebeldia no AT.        | Criar os filhos "na disciplina e admoestação do Senhor" sem os provocar à ira (Ef 6:4; Cl 3:21).                                        | Troca a pressão por desempenho  por firmeza com graça em relação aos filhos.                                                                                                                                                             |
+### 1. O salto do "não quebrarás" para o "mistério"  
+Nos Evangelhos, quando os fariseus testam Jesus sobre o divórcio (Mateus 19:3-9), Ele remete para o princípio da criação e expõe a dureza do coração humano sob a Lei. 
+Em Efésios 5:25-33, Paulo pega nessa mesma união de Gênesis 2:24 e revela o que estava oculto: **é um quadro de Cristo e da Igreja**. 
+Quando um marido legalista lê apenas Efésios 5:23, ele transforma "cabeça" em controlo e “sujeição” em “opressão”; quando lê com e como graça, continua a ler e lê "morrer por ela" (Ef 5:25) e "nutrir e sustentar" (Ef 5:29). Tal não vemos na mesma explanação nos evangelhos.
+### 2. Casamentos mistos e o fim do medo da "contaminação"  
+Um ponto muito prático em 1 Coríntios 7:12-16 é o contraste com a lógica separacionista da aliança antiga. Na dispensação da graça, um crente casado com alguém que não crê não tem ordem de divórcio automático para "limpar" a casa; a presença da graça ali tem peso real (1 Co 7:14). 
+### 3. Corpo sobre o próprio corpo (anti-legalismo sexual e emocional)  
+1 Coríntios 7:3-5 desmonta tanto o ascetismo que despreza o casamento como a exigência fria. Também Paulo a escrever
+A reciprocidade ("o marido não tem autoridade sobre o seu próprio corpo, mas sim a mulher") tira o casamento do tribunal da Lei e coloca-o na mordomia.  
+#### Atenção a um ponto de rigor no teu texto (para revisão)  
+- **Coerência terminológica:** O teu rascunho mistura português europeu (ex.: _Fontaínhas_, _dízimo_, _perceber_) com expressões/grafias do Brasil (_despejado_, _bem-sintados_, _inbuscáveis_, _divisão de direita_ — este último parece tradução literal de _right division_). Uniformizar para PT-PT (ou manter o registo da tua igreja/PPT) dá mais peso ao estudo.  
+- **Cuidado com o argumento sobre 1 João / Tiago / Hebreus:** Na tua secção 4, dizer que um crente "está em apuros" se ler esses livros vai gerar resistência imediata em quase qualquer auditório. Em contexto _Mid-Acts_, costuma funcionar melhor explicar **a quem falam primeiro e qual é o tema central** (por exemplo, a prova visível da fé em Tiago ou a perseverança de judeus tentados a voltar ao templo em Hebreus) sem desvalorizar a inspiração do texto.  
+- **Nota sobre "104 contradições":** Se mantiveres a lista de referência, convém assumir claramente que são **tensões aparentes** resolvidas por contexto/destinatário, para não dar munição a quem lê o artigo por cima.
 
 ## 7 Sua Saúde
 
 Desde evitar ajuda médica até colocar todas as suas esperanças em uma cura, a fé de muitos é destruída quando coisas ruins acontecem e entes queridos morrem. Entender o que Deus está fazendo hoje (a questão dispensacional) lhe dá graça e sabedoria suficientes para saber como os problemas podem tornar sua fé mais forte em vez de mais fraca.
+
+| Eixo                       | Evangelhos e início de Atos                                                                                 | Epístolas Paulinas (especialmente as posteriores)                                                                      | Implicação para a saúde hoje                                                            |
+| -------------------------- | ----------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| Alcance das curas          | Multidões inteiras curadas; até sombras e lenços curam (Mt 4:24; At 5:15-16; At 19:11-12).                  | Curas pontuais deixam de ser regra; colaboradores ficam doentes e não são curados de imediato (2 Tm 4:20; Fl 2:25-27). | A ausência de cura física não prova falta de fé nem desaprovação de Deus.               |
+| Função dos sinais          | Confirmar o Messias, o Reino anunciado a Israel e o início da comissão (Jo 20:30-31; Mc 16:17-18; At 2:22). | A ênfase desloca-se para a sã doutrina, a firmeza na tribulação e a esperança celestial (2 Co 4:16-18; 1 Tm 5:23).     | Evita exigir hoje um "laboratório de sinais" que já não funciona como no livro de Atos. |
+| Uso de meios médicos       | Quase não se destaca o recurso a médicos; antes se critica quem gastou tudo sem melhorar (Mc 5:26).         | Conselho explícito de uso de remédio/cuidados práticos: "usa um pouco de vinho por causa do estômago" (1 Tm 5:23).     | Medicina e oração não competem; a graça enquadra o cuidado médico sem superstição.      |
+| Sofrimento físico do servo | O Messias cura e livra; os discípulos recebem autoridade sobre enfermidades (Mt 10:1, 8).                   | O "espinho na carne" permanece apesar de três pedidos para ser removido (2 Co 12:7-9).                                 | O corpo pode continuar frágil enquanto o "homem interior" é renovado (2 Co 4:16).       |
+| Promessa de restauração    | Esperança muito ligada à restauração visível e terrena do Reino/Israel (At 3:19-21).                        | Redenção final do corpo reservada para o futuro — glória, não remendo temporal (Rm 8:23; Fp 3:20-21).                  | A confiança assenta na ressurreição futura, não na garantia de imunidade agora.         |
+
+### 1. O "arco" dentro da própria carreira de Paulo  
+Um detalhe que costuma convencer quem hesita é comparar as cartas mais antigas com as cartas pastorais:  
+
+- **Trófimo:** em **2 Timóteo 4:20**, Paulo não o cura nem o deixa pronto para a viagem — _"deixei Trófimo doente em Mileto"_.  
+- **Epafrodito:** em **Filipenses 2:25-27**, ele quase morre ao servir e Deus tem misericórdia dele, mas o tom é de alívio pela providência, não de exibição de poder taumatúrgico.  
+- **Timóteo:** em **1 Timóteo 5:23**, há uma prescrição simples e realista em vez de imposição de mãos para cura instantânea.
+- **Lucas:** em Colossenses 4:14 é quando percebemos que Paulo agora precisava de um médico com ele nas suas viagens.
+
+### 2. O espinho na carne e o limite da oração por cura  
+Em **2 Coríntios 12:7-10**, o problema não é falta de oração — Paulo pede três vezes. A resposta de Deus é _"A minha graça te basta"_. Num estudo dispensacional, isso desmonta dois extremos:  
+
+- O **triunfalismo** (culpar o doente ou a família pela falta de cura).  
+- O **fatalismo frio** (achar que não vale a pena orar por quem sofre).
+  
+### 3. Luto, morte e esperança sem negação  
+Quando alguém morre, a divisão correta ajuda a não confundir o tempo presente com o juízo ou a derrota. Em **1 Tessalonicenses 4:13-18**, o luto existe, mas não é "como os demais que não têm esperança". A paz vem de saber que a morte do corpo não anula a união com Cristo.
+
+#### Ajuste de texto no teu rascunho  
+
+- Na frase sobre o "espinho" e a saúde, evita dar a entender que quem recorre a médicos está a "desistir da fé"; pelo contrário, o argumento ganha força se mostrares que **rejeitar cuidados médicos por orgulho doutrinário** é tão problemático quanto **fazer da cura física o único termómetro de Deus**.
 
 ## 8 Sua Carreira
 

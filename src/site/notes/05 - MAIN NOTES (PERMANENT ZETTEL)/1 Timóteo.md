@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"tags":["1timoteo"],"mature-status":"Teen","message_category":"Estudo Bíblico","created":"2026-11-28T04:40:45.587+00:00","speech-status":"A fazer","local":"iqc","dg-note-icon":"teen","noteIcon":"teen","updated":"2026-11-28T04:40:45.589+00:00","title":"1 Timóteo","dgPassFrontmatter":true,"permalink":"/05-main-notes-permanent-zettel/1-timoteo/","dg-note-properties":{"tags":["1timoteo"],"mature-status":"Teen","message_category":"Estudo Bíblico","created":"April 25, 2020 00:04","speech-status":"A fazer","local":"iqc","noteIcon":"teen","updated":"2026-01-28 14:24","title":"1 Timóteo","dgPassFrontmatter":"true"}}
+{"dg-publish":true,"tags":["1timoteo"],"mature-status":"Teen","message_category":"Estudo Bíblico","created":"2026-08-23T21:06:18.996+01:00","speech-status":"A fazer","local":"iqc","dg-note-icon":"teen","noteIcon":"teen","updated":"2026-08-23T21:06:18.997+01:00","title":"1 Timóteo","dgPassFrontmatter":true,"permalink":"/05-main-notes-permanent-zettel/1-timoteo/","dg-note-properties":{"tags":["1timoteo"],"mature-status":"Teen","message_category":"Estudo Bíblico","created":"April 25, 2020 00:04","speech-status":"A fazer","local":"iqc","noteIcon":"teen","updated":"2026-01-28 14:24","title":"1 Timóteo","dgPassFrontmatter":"true"}}
 ---
 
 [[Home\|Back home]]
