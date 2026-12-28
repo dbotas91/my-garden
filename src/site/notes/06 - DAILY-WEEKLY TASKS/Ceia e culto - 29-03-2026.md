@@ -1,5 +1,5 @@
 ---
-{"tags":["2026-03"],"dg-publish":true,"dg-note-icon":"stone","noteIcon":"stone","permalink":"/06-daily-weekly-tasks/ceia-e-culto-29-03-2026/","dgPassFrontmatter":true,"created":"2026-11-28T04:40:46.102+00:00","updated":"2026-11-28T04:40:46.102+00:00","dg-note-properties":{"tags":["2026-03"],"noteIcon":"stone"}}
+{"tags":["2026-03"],"dg-publish":true,"dg-note-icon":"stone","noteIcon":"stone","permalink":"/06-daily-weekly-tasks/ceia-e-culto-29-03-2026/","dgPassFrontmatter":true,"created":"2026-11-21T15:03:43.551+00:00","updated":"2026-11-21T15:03:43.551+00:00","dg-note-properties":{"tags":["2026-03"],"noteIcon":"stone"}}
 ---
 
 Status: [[09 - STATUS NOTES/Concluído\|Concluído]]

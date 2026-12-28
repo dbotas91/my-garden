@@ -1,5 +1,5 @@
 ---
-{"tags":["2026-02"],"dg-publish":true,"dg-note-icon":"chest","noteIcon":"chest","permalink":"/06-daily-weekly-tasks/estudo-biblico-25-02-2026/","dgPassFrontmatter":true,"created":"2026-11-28T04:40:46.131+00:00","updated":"2026-11-28T04:40:46.131+00:00","dg-note-properties":{"tags":["2026-02"],"noteIcon":"chest"}}
+{"tags":["2026-02"],"dg-publish":true,"dg-note-icon":"chest","noteIcon":"chest","permalink":"/06-daily-weekly-tasks/estudo-biblico-25-02-2026/","dgPassFrontmatter":true,"created":"2026-11-21T15:03:43.552+00:00","updated":"2026-11-21T15:03:43.552+00:00","dg-note-properties":{"tags":["2026-02"],"noteIcon":"chest"}}
 ---
 
 Status: [[09 - STATUS NOTES/Concluído\|Concluído]]

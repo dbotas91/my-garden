@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"tags":["tasksandactivities2025"],"created":"2026-11-28T04:40:46.181+00:00","updated":"2026-11-28T04:40:46.181+00:00","dg-note-icon":"signpost","noteIcon":"signpost","dgPassFrontmatter":true,"permalink":"/07-indexes/2026-atividades-e-tarefas/","dg-note-properties":{"tags":["tasksandactivities2025"],"created":"2026-03-04 18:34","updated":"2026-03-04 18:34","noteIcon":"signpost","dgPassFrontmatter":"true"}}
+{"dg-publish":true,"tags":["tasksandactivities2025"],"created":"2026-11-21T15:03:43.552+00:00","updated":"2026-11-21T15:03:43.552+00:00","dg-note-icon":"signpost","noteIcon":"signpost","dgPassFrontmatter":true,"permalink":"/07-indexes/2026-atividades-e-tarefas/","dg-note-properties":{"tags":["tasksandactivities2025"],"created":"2026-03-04 18:34","updated":"2026-03-04 18:34","noteIcon":"signpost","dgPassFrontmatter":"true"}}
 ---
 
 [[Home\|Back home]]

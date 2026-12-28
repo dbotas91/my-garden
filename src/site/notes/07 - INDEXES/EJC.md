@@ -1,5 +1,5 @@
 ---
-{"tags":["ejc"],"dg-publish":true,"dg-note-icon":"signpost","noteIcon":"signpost","permalink":"/07-indexes/ejc/","dgPassFrontmatter":true,"created":"2026-11-28T04:40:46.188+00:00","updated":"2026-11-28T04:40:46.190+00:00","dg-note-properties":{"tags":["ejc"],"noteIcon":"signpost"}}
+{"tags":["ejc"],"dg-publish":true,"dg-note-icon":"signpost","noteIcon":"signpost","permalink":"/07-indexes/ejc/","dgPassFrontmatter":true,"created":"2026-02-03T09:43:48.223+00:00","updated":"2026-02-03T09:43:48.223+00:00","dg-note-properties":{"tags":["ejc"],"noteIcon":"signpost"}}
 ---
 
 # ⛺ EJC

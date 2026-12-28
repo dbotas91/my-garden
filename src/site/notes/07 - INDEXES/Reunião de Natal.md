@@ -1,5 +1,5 @@
 ---
-{"tags":["natal"],"dg-publish":true,"dg-note-icon":"signpost","noteIcon":"signpost","created":"2026-11-28T04:40:46.207+00:00","updated":"2026-11-28T04:40:46.207+00:00","dgPassFrontmatter":true,"kanban-plugin":"board","permalink":"/07-indexes/reuniao-de-natal/","dg-note-properties":{"tags":["natal"],"noteIcon":"signpost","created":"<% tp.date.now(\"YYYY-MM-DD HH:mm\") %>","updated":"<% tp.date.now(\"YYYY-MM-DD HH:mm\") %>","dgPassFrontmatter":"true","kanban-plugin":"board"}}
+{"tags":["natal"],"dg-publish":true,"dg-note-icon":"signpost","noteIcon":"signpost","created":"2026-02-03T09:43:48.223+00:00","updated":"2026-02-03T09:43:48.224+00:00","dgPassFrontmatter":true,"kanban-plugin":"board","permalink":"/07-indexes/reuniao-de-natal/","dg-note-properties":{"tags":["natal"],"noteIcon":"signpost","created":"<% tp.date.now(\"YYYY-MM-DD HH:mm\") %>","updated":"<% tp.date.now(\"YYYY-MM-DD HH:mm\") %>","dgPassFrontmatter":"true","kanban-plugin":"board"}}
 ---
 
 
