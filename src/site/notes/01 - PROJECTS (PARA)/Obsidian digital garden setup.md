@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-note-icon":"teen","noteIcon":"teen","created":"2026-11-28T04:40:44.273+00:00","updated":"2026-11-28T04:40:44.274+00:00","permalink":"/01-projects-para/obsidian-digital-garden-setup/","dgPassFrontmatter":true,"dg-note-properties":{"noteIcon":"teen","created":"<% tp.date.now(\"YYYY-MM-DD HH:mm\") %>","updated":"<% tp.date.now(\"YYYY-MM-DD HH:mm\") %>"}}
+{"dg-publish":true,"dg-note-icon":"teen","noteIcon":"teen","created":"2026-02-03T09:43:48.172+00:00","updated":"2026-02-03T09:43:48.172+00:00","permalink":"/01-projects-para/obsidian-digital-garden-setup/","dgPassFrontmatter":true,"dg-note-properties":{"noteIcon":"teen","created":"<% tp.date.now(\"YYYY-MM-DD HH:mm\") %>","updated":"<% tp.date.now(\"YYYY-MM-DD HH:mm\") %>"}}
 ---
 
 

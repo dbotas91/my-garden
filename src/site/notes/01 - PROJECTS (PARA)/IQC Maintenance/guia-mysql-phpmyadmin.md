@@ -1,5 +1,5 @@
 ---
-{"title":"Guia MySQL / phpMyAdmin no Docker","date":"2026-10-29","dg-publish":true,"mature-status":"canon","created":"2026-11-28T04:40:44.272+00:00","dg-note-icon":"canon","noteIcon":"canon","updated":"2026-11-28T04:40:44.272+00:00","dgPassFrontmatter":true,"permalink":"/01-projects-para/iqc-maintenance/guia-mysql-phpmyadmin/","dg-note-properties":{"title":"Guia MySQL / phpMyAdmin no Docker","date":"2026-10-29","mature-status":"canon","created":"2026-03-04 11:58","noteIcon":"canon","updated":"2026-03-04 11:58","dgPassFrontmatter":"true"}}
+{"title":"Guia MySQL / phpMyAdmin no Docker","date":"2026-10-29","dg-publish":true,"mature-status":"canon","created":"2026-11-21T15:03:43.547+00:00","dg-note-icon":"canon","noteIcon":"canon","updated":"2026-11-21T15:03:52.159+00:00","dgPassFrontmatter":true,"permalink":"/01-projects-para/iqc-maintenance/guia-mysql-phpmyadmin/","dg-note-properties":{"title":"Guia MySQL / phpMyAdmin no Docker","date":"2026-10-29","mature-status":"canon","created":"2026-03-04 11:58","noteIcon":"canon","updated":"2026-03-04 11:58","dgPassFrontmatter":"true"}}
 ---
 
 

@@ -1,5 +1,5 @@
 ---
-{"title":"Guia Completo e Configuração do TMUX","date":"2026-10-28","tags":["tmux","terminal","linux","wsl","produtividade","dotfiles"],"dg-publish":true,"mature-status":"canon","created":"2026-11-28T04:40:44.272+00:00","dg-note-icon":"canon","noteIcon":"canon","updated":"2026-11-28T07:43:37.687+00:00","dgPassFrontmatter":true,"permalink":"/01-projects-para/iqc-maintenance/guia-tmux-completo/","dg-note-properties":{"title":"Guia Completo e Configuração do TMUX","date":"2026-10-28","tags":["tmux","terminal","linux","wsl","produtividade","dotfiles"],"mature-status":"canon","created":"2026-03-04 11:58","noteIcon":"canon","updated":"2026-03-04 11:58","dgPassFrontmatter":"true"}}
+{"title":"Guia Completo e Configuração do TMUX","date":"2026-10-28","tags":["tmux","terminal","linux","wsl","produtividade","dotfiles"],"dg-publish":true,"mature-status":"canon","created":"2026-11-21T15:03:43.547+00:00","dg-note-icon":"canon","noteIcon":"canon","updated":"2026-11-21T15:03:52.386+00:00","dgPassFrontmatter":true,"permalink":"/01-projects-para/iqc-maintenance/guia-tmux-completo/","dg-note-properties":{"title":"Guia Completo e Configuração do TMUX","date":"2026-10-28","tags":["tmux","terminal","linux","wsl","produtividade","dotfiles"],"mature-status":"canon","created":"2026-03-04 11:58","noteIcon":"canon","updated":"2026-03-04 11:58","dgPassFrontmatter":"true"}}
 ---
 
 
