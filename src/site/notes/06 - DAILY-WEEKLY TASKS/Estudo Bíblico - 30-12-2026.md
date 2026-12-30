@@ -1,5 +1,5 @@
 ---
-{"tags":["2026-12"],"dg-publish":true,"dg-note-icon":"chest","noteIcon":"chest","permalink":"/06-daily-weekly-tasks/estudo-biblico-30-12-2026/","dgPassFrontmatter":true,"created":"2026-12-24T14:26:39.459+00:00","updated":"2026-12-30T17:04:20.017+00:00","dg-note-properties":{"tags":["2026-12"],"noteIcon":"chest"}}
+{"tags":["2026-12"],"dg-publish":true,"dg-note-icon":"chest","noteIcon":"chest","permalink":"/06-daily-weekly-tasks/estudo-biblico-30-12-2026/","dgPassFrontmatter":true,"created":"2026-12-24T14:26:39.459+00:00","updated":"2026-12-30T17:13:25.502+00:00","dg-note-properties":{"tags":["2026-12"],"noteIcon":"chest"}}
 ---
 
 Status: [[09 - STATUS NOTES/Concluído\|Concluído]]
@@ -13,12 +13,6 @@ Tags: [[10 - TAGS/2026-12\|2026-12]]
 
 # Motivos de oração 
 
-- [X] O Carlos também foi para cima a um jantar dos 50 anos que acabou o secundário e aproveitou para falar de Cristo a eles novamente passados 50 anos
-- [X] Mila (Bogusia), mãe e Kasia (irmã) e pai
-	- [ ] a mãe vai ficar até dia 31
-	- [ ] o Timóteo teve adoentado no hospital porque vomitou bastante, mas já está bom
-- [x] Sara Gomes - 
-- [x] Vladimir
 - [ ] José e Cristina Carvalho
 - [ ] Luís e a família
 - [ ] Priscila
