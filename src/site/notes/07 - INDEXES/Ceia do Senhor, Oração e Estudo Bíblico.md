@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"tags":null,"created":"2026-12-24T14:26:39.460+00:00","updated":"2026-12-24T14:26:39.460+00:00","dg-note-icon":"signpost","noteIcon":"signpost","dgPassFrontmatter":true,"permalink":"/07-indexes/ceia-do-senhor-oracao-e-estudo-biblico/","dg-note-properties":{"tags":null,"created":"<% tp.date.now(\"YYYY-MM-DD HH:mm\") %>","updated":"<% tp.date.now(\"YYYY-MM-DD HH:mm\") %>","noteIcon":"signpost","dgPassFrontmatter":"true"}}
+{"dg-publish":true,"tags":null,"created":"2026-12-24T14:26:39.460+00:00","updated":"2026-12-30T17:07:32.207+00:00","dg-note-icon":"signpost","noteIcon":"signpost","dgPassFrontmatter":true,"permalink":"/07-indexes/ceia-do-senhor-oracao-e-estudo-biblico/","dg-note-properties":{"tags":null,"created":"<% tp.date.now(\"YYYY-MM-DD HH:mm\") %>","updated":"<% tp.date.now(\"YYYY-MM-DD HH:mm\") %>","noteIcon":"signpost","dgPassFrontmatter":"true"}}
 ---
 
 [[Home\|Back home]]
@@ -8,6 +8,13 @@
 ## Descrição geral
 Este índice cobre os tópicos e motivos de oração cobertos na Ceia do Senhor, oração e Estudos Bíblicos.
 Estão organizados por ano-mês com referências às Tags.
+
+## 2027
+### Tags (Por ano-mês)
+- 
+
+### Todas as notas (ordenadas por data ascendente)
+- 
 
 ## 2026
 ### Tags (Por ano-mês)
@@ -53,6 +60,7 @@ Estão organizados por ano-mês com referências às Tags.
 - [[06 - DAILY-WEEKLY TASKS/Ceia e ED - 15-11-2026\|Ceia e ED - 15-11-2026]]
 - [[06 - DAILY-WEEKLY TASKS/Ceia e ED - 06-12-2026\|Ceia e ED - 06-12-2026]]
 - [[06 - DAILY-WEEKLY TASKS/Ceia e ED - 13-12-2026\|Ceia e ED - 13-12-2026]]
+- [[06 - DAILY-WEEKLY TASKS/Estudo Bíblico - 30-12-2026\|Estudo Bíblico - 30-12-2026]]
 
 ## 2025
 ### Tags (Por ano-mês)
