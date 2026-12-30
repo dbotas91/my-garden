@@ -1,5 +1,5 @@
 ---
-{"tags":["2026-12"],"dg-publish":true,"dg-note-icon":"chest","noteIcon":"chest","permalink":"/06-daily-weekly-tasks/estudo-biblico-30-12-2026/","dgPassFrontmatter":true,"created":"2026-12-24T14:26:39.459+00:00","updated":"2026-12-30T17:13:25.502+00:00","dg-note-properties":{"tags":["2026-12"],"noteIcon":"chest"}}
+{"tags":["2026-12"],"dg-publish":true,"dg-note-icon":"chest","noteIcon":"chest","permalink":"/06-daily-weekly-tasks/estudo-biblico-30-12-2026/","dgPassFrontmatter":true,"created":"2026-12-24T14:26:39.459+00:00","updated":"2026-12-30T17:55:22.936+00:00","dg-note-properties":{"tags":["2026-12"],"noteIcon":"chest"}}
 ---
 
 Status: [[09 - STATUS NOTES/Concluído\|Concluído]]
@@ -21,24 +21,24 @@ Tags: [[10 - TAGS/2026-12\|2026-12]]
 - [ ] Raquel Quental
 - [ ] Rafael e família
 - [ ] Cristina e família
-- [X] Beatriz e Lucas
+- [ ] Lucas, Beatriz e Tiago (Quental)
 - [ ] Manuela
 - [ ] Nando e Vanda
-- [x] Osmany e Família 
+- [ ] Osmany e Família
 - [ ] Elói e Família
-	- [x] Georgina, Ferreira (tios do Elói), filha adotiva e família (conversão)
+	- [ ] Georgina, Ferreira (tios do Elói), filha adotiva e família (conversão)
 - [ ] Carlos e Lúcia
 - [ ] Odete e família
-	- [ ] - [ ] João Artur 
+	- [ ]  João Artur 
 	- [ ] Carlos Cruz, Ana Teresa e Pedro 
-- [x] Rui Palma e família 
+- [ ] Rui Palma e família
 - [x] Eric e Joyce, casal que tem vindo
 - [ ] Ricardo 
 - [ ] Alex e a Beatriz um casal que estava a vir e não tem vindo ao tempo
 - [ ] Paulo Ribeiro 
 - [ ] Luísa e Guilherme Primo 
-- [x] Ruben (pais, Rodrigo, avós)
-- [X] João Miguel, mãe e avós
+- [ ] Ruben (pais, Rodrigo, avós)
+- [ ] João Miguel, mãe e avós
 - [ ] Inácia (saúde) 
 - [x] Aninhas (saúde) 
 - [ ] José Almeida (saúde) 
@@ -50,18 +50,18 @@ Tags: [[10 - TAGS/2026-12\|2026-12]]
 - [ ] Cheila e família 
 - [ ] Afonso e Inês e filho 
 - [ ] Sãozita (nova vida com nova casa)
-- [x] Família Swaim - Filha do Mark Swaim 
-- [x] Carlos Cerqueira (saúde; está a combater um cancro) - Carlos Cerqueira está com cancro e a fazer quimioterapia 
+- [ ] Família Swaim - Filha do Mark Swaim
+- [ ] Peter Cerqueira e famíla (o pai Carlos Cerqueira e a mãe Margarida)
 - [ ] Luisa e Guilherme, filhos da irmã Francisca e Márcia (neta), que foi mãe de um menino. 
 - [ ] Filomena (mãe do Dário e Márcio) 
-- [x] Márcio e Naná (casamento e local onde viverão) 
+- [ ] Márcio e Naná
 - [ ] Esposa do irmão Paulo Oliveira das Costeiras 
-- [x] João Pedro Lopes que se reúne nas Costeiras (saúde) 
+- [ ] João Pedro Lopes que se reúne nas Costeiras (saúde)
 - [ ] José Pires e Pat Pires (saúde) 
 - [ ] Continuar a orar pelos filhos do irmão Amadeu e famílias (Samuel e João) 
 - [ ] Orar pelo meu camarada André Teixeira, Rita (esposa) e Gabriel (filho)
 - [ ] Carmen e Inácia 
-- [x] Pelas viúvas
+- [ ] Pelas viúvas
 - [ ] Irm. Albano e família 
-- [x] Irm. Alberto Veríssimo  
-- [x] Mariquinha e família
+- [ ] Irm. Alberto Veríssimo
+- [ ] Mariquinha e família
