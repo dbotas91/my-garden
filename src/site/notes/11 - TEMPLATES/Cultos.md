@@ -1,5 +1,5 @@
 ---
-{"tags":null,"dg-publish":true,"dg-note-icon":"stone","noteIcon":"stone","permalink":"/11-templates/cultos/","dgPassFrontmatter":true,"created":"2026-11-28T04:40:52.074+00:00","updated":"2026-11-28T04:40:52.074+00:00","dg-note-properties":{"tags":null,"noteIcon":"stone"}}
+{"tags":null,"dg-publish":true,"dg-note-icon":"stone","noteIcon":"stone","permalink":"/11-templates/cultos/","dgPassFrontmatter":true,"created":"2026-02-03T09:43:49.150+00:00","updated":"2026-02-03T09:43:49.150+00:00","dg-note-properties":{"tags":null,"noteIcon":"stone"}}
 ---
 
 Status: 
