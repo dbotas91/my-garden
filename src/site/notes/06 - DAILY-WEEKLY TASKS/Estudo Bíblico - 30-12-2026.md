@@ -1,5 +1,5 @@
 ---
-{"tags":["2026-12"],"dg-publish":true,"dg-note-icon":"chest","noteIcon":"chest","permalink":"/06-daily-weekly-tasks/estudo-biblico-30-12-2026/","dgPassFrontmatter":true,"created":"2026-12-24T14:26:39.459+00:00","updated":"2026-12-30T17:55:22.936+00:00","dg-note-properties":{"tags":["2026-12"],"noteIcon":"chest"}}
+{"tags":["2026-12"],"dg-publish":true,"dg-note-icon":"chest","noteIcon":"chest","permalink":"/06-daily-weekly-tasks/estudo-biblico-30-12-2026/","dgPassFrontmatter":true,"created":"2026-12-24T14:26:39.459+00:00","updated":"2026-12-30T17:58:24.674+00:00","dg-note-properties":{"tags":["2026-12"],"noteIcon":"chest"}}
 ---
 
 Status: [[09 - STATUS NOTES/Concluído\|Concluído]]
@@ -9,7 +9,7 @@ Tags: [[10 - TAGS/2026-12\|2026-12]]
 
 
 # Leitura da Bíblia 
-- [/] 1 Timóteo 2:11-12
+- [ ] 1 Timóteo 2:11-12
 
 # Motivos de oração 
 
